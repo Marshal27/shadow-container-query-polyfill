@@ -44,7 +44,7 @@
     "prettier": "^2.6.2",
     "rimraf": "^3.0.2",
     "selenium-webdriver": "^4.3.0",
-    "superstatic": "^8.0.0",
+    "superstatic": "^10.0.0",
     "ts-node": "^10.9.1"
   }
 }
